@@ -18,19 +18,6 @@ projects:
     description: >
       The SONATA project aims to improve earthquake safety in Italy’s built environment, with a special focus on non-structural elements that significantly impact economic losses and recovery. Using innovative tools like the 9DLAB shaking table, sensors, AI, and image recognition, SONATA will develop advanced methods to assess seismic damage and create accurate fragility functions. These tools will be integrated into a prototype system and tested through a real-world case study to support effective risk management and decision-making.
 
-  - key: reluis-24-26
-    title: "Progetto DPC/ReLUIS 2024–2026: WP5.4: Rapid, low impact and integrated retrofitting schemes for bridges"
-    acronym: "ReLUIS"
-    period: "Apr 2024 – Mar 2026"
-    role: "Task Coordinator"
-    logo: "/assets/images/logos/reluis.png"
-    url: 
-    funding: "Italian Civil Protection Department (DPC)"
-    funding_url: "https://www.reluis.it"
-    budget: "€75,000"
-    description: >
-      The investigation of damage mechanisms in existing bridge structures commonly found throughout Italy and comparison with past damage observations. The objective is to investigate the level of inter- and intra-structure correlation between these typologies to facilitate the more refined regional assessment and prioritisation of required interventions.
-
   - key: efehr
     title: "European Facilities for Earthquake Hazard and Risk"
     acronym: "EFEHR"

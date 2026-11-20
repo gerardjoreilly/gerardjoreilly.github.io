@@ -19,6 +19,19 @@ projects:
       and geotechnical engineering across 13 partners from 8 countries, engaging 518 researchers from 128 institutes
       in 55 countries over 69 funded user projects.
 
+  - key: reluis-24-26
+    title: "Progetto DPC/ReLUIS 2024–2026: WP5.4 — Rapid, low-impact and integrated retrofitting schemes for bridges"
+    acronym: "ReLUIS"
+    period: "Jan 2024 – Dec 2026"
+    role: "Task Coordinator"
+    logo: "/assets/images/logos/reluis.png"
+    url: 
+    funding: "Italian Civil Protection Department (DPC)"
+    funding_url: "https://www.reluis.it"
+    budget: "€75,000"
+    description: >
+      The investigation of damage mechanisms in existing bridge structures commonly found throughout Italy and comparison with past damage observations. The objective is to investigate the level of inter- and intra-structure correlation between these typologies to facilitate the more refined regional assessment and prioritisation of required interventions.
+
   - key: rossini
     title: "Progettazione, realizzazione e sperimentazione di un sistema prototipale di navigazione risk-aware per la gestione e mitigazione del RischiO SiSmico in industrie a rischio di INcidente rIlevante"
     acronym: "ROSSINI"
