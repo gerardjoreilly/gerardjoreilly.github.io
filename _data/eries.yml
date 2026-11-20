@@ -32,6 +32,11 @@ description: >
   develop future standards for experimental techniques, and created a platform for innovative solutions and
   next-generation technologies.
 
+  The research carried out through the ERIES user projects is documented in two open access volumes of Springer's
+  Lecture Notes in Civil Engineering series, edited by Gerard J. O'Reilly and Gian Michele Calvi: the Proceedings of
+  ERIES-IW2025 (Lisbon, 26 chapters) and the Proceedings of ERIES-IW2026 (Pavia, 68 chapters). Both volumes are free to
+  download and are listed under the related publications below.
+
   With all activities now complete, ERIES leaves a lasting contribution toward reducing losses, managing natural hazard
   risk, and building a greener and more sustainable engineering future in Europe.
 
@@ -39,6 +44,10 @@ include_past_team: true
 
 # News (newest first)
 project_news:
+  - title: "ERIES-IW2026 proceedings published open access"
+    date: "2026-11-20"
+    url: "https://doi.org/10.1007/978-3-032-35469-3"
+    excerpt: "The proceedings of the 2026 International Workshop were published as an open access volume in Springer's Lecture Notes in Civil Engineering series (vol. 913), edited by Gerard J. O'Reilly and Gian Michele Calvi. The volume collects 68 contributions on the experimental campaigns carried out through ERIES in wind, geotechnical and earthquake engineering."
   - title: "Results presented at ICONHIC 2026, Chania, Greece"
     date: "2026-06-30"
     url: "https://eries.eu/2026-international-workshop-summary-and-highlights/"
@@ -62,7 +71,7 @@ project_news:
   - title: "2025 International Workshop (ERIES-IW2025), Lisbon"
     date: "2025-05-07"
     url: "https://eries.eu/iw2025-summary-highlights/"
-    excerpt: "Gerard organised the 2025 International Workshop hosted by LNEC in Lisbon, Portugal. Over 100 participants attended to discuss the progress of ERIES transnational access user projects."
+    excerpt: "Gerard organised the 2025 International Workshop hosted by LNEC in Lisbon, Portugal. Over 100 participants attended to discuss the progress of ERIES transnational access user projects. The 26 papers presented were published as an open access Springer volume (Lecture Notes in Civil Engineering, vol. 718)."
   - title: "ERIES session at WCEE 2024, Milan"
     date: "2024-07-03"
     url:
@@ -101,13 +110,10 @@ videos:
 
 # Publications
 related_publications:
-  - "[O'Reilly, G. J., et al. (2026). Exploring the scientific and societal reach of the ERIES project. *4th International Conference on Natural Hazards & Infrastructure (ICONHIC 2026)*, Chania, Greece. [PDF](http://gerardjoreilly.github.io/assets/documents/conference-papers/iconhic-2026-eries.pdf)"
-  - "[O'Reilly, G. J., & Calvi, G. M. (2025). ERIES: Advancing frontier knowledge in earthquake and wind engineering through experimental research. *COMPDYN 2025*, Rhodes, Greece. [PDF](http://gerardjoreilly.github.io/assets/documents/conference-papers/COMPDYN2025-24714.pdf)"
-  - "[O'Reilly, G. J., et al. (2025). Advancing Seismic Design and Assessment through Experimental Testing: Insights from the ERIES Project. *3rd Croatian Conference on Earthquake Engineering*, Split, Croatia."
-  - "[O'Reilly, G. J., & Calvi, G. M. (2024). ERIES: Advancing frontier knowledge in earthquake engineering through laboratory testing. *18th World Conference on Earthquake Engineering*, Milan, Italy. [PDF](http://gerardjoreilly.github.io/assets/documents/conference-papers/WCEE2024-OReilly_Calvi.pdf)"
-  - "[Ponte, M., et al. (2024). Retrofitting of stone masonry using innovative grid-based composites: the ERIES-RESTORING project. *18th World Conference on Earthquake Engineering*, Milan, Italy. [PDF](http://gerardjoreilly.github.io/assets/documents/conference-papers/WCEE2024-Ponte_etal.pdf)"
-  - "[O'Reilly, G. J. (2023). European research synergies towards loss and risk-driven mitigation approaches. *20th International Symposium of the Macedonian Association of Structural Engineers (MASE)*, Skopje, N. Macedonia. [Presentation](http://gerardjoreilly.github.io/assets/documents/presentations/MASE20_Presentation_OReilly.pdf)"
-  - "[Gentile, R., et al. (2026). Energy‐Based Characterisation of Earthquake Damage in Masonry Infills Through Combined In‐Plane and Out‐of‐Plane Experimental Tests. *Earthquake Engineering & Structural Dynamics.* [PDF](http://gerardjoreilly.github.io/assets/documents/journal-articles/gentile-2026-enfrag.pdf)"
-  - "[Damiani, N., et al. (2026). Experimental out-of-plane seismic response of URM gables: Role of roof flexibility and differential input. *Engineering Structures.* [PDF](http://gerardjoreilly.github.io/assets/documents/journal-articles/damiani-2026-supreme.pdf)"
-  - "[Ponte, M., et al. (2026). Full-scale cyclic shear-compression testing of stone masonry retrofitted with CRM and FRM: The ERIES-RESTORING project. *Construction and Building Materials.* [PDF](http://gerardjoreilly.github.io/assets/documents/journal-articles/ponte-2026-restoring.pdf)"
-  - "[Sharma, S., et al. (2025). Experimental data from out-of-plane shake-table tests on unreinforced masonry gables. *Earthquake Spectra.* [PDF](http://gerardjoreilly.github.io/assets/documents/journal-articles/sharma-et-al-2025-experimental-data-from-out-of-plane-shake-table-tests-on-unreinforced-masonry-gables.pdf)"
+  - "O'Reilly, G. J., & Calvi, G. M. (Eds.) (2026). *Engineering Research Infrastructures for European Synergies: Proceedings of ERIES-IW2026*. Lecture Notes in Civil Engineering, vol. 913. Springer, Cham. Open Access. [Link](https://doi.org/10.1007/978-3-032-35469-3)"
+  - "O'Reilly, G. J., & Calvi, G. M. (Eds.) (2025). *Engineering Research Infrastructures for European Synergies: Proceedings of ERIES-IW2025*. Lecture Notes in Civil Engineering, vol. 718. Springer, Cham. Open Access. [Link](https://doi.org/10.1007/978-3-031-98893-6) [PDF](http://gerardjoreilly.github.io/assets/documents/chapters/eries-iw2025.pdf)"
+  - "O'Reilly, G. J., et al. (2026). Exploring the scientific and societal reach of the ERIES project. *4th International Conference on Natural Hazards & Infrastructure (ICONHIC 2026)*, Chania, Greece. [PDF](http://gerardjoreilly.github.io/assets/documents/conference-papers/iconhic-2026-eries.pdf)"
+  - "O'Reilly, G. J., & Calvi, G. M. (2025). ERIES: Advancing frontier knowledge in earthquake and wind engineering through experimental research. *COMPDYN 2025*, Rhodes, Greece. [PDF](http://gerardjoreilly.github.io/assets/documents/conference-papers/COMPDYN2025-24714.pdf)"
+  - "O'Reilly, G. J., et al. (2025). Advancing Seismic Design and Assessment through Experimental Testing: Insights from the ERIES Project. *3rd Croatian Conference on Earthquake Engineering*, Split, Croatia."
+  - "O'Reilly, G. J., & Calvi, G. M. (2024). ERIES: Advancing frontier knowledge in earthquake engineering through laboratory testing. *18th World Conference on Earthquake Engineering*, Milan, Italy. [PDF](http://gerardjoreilly.github.io/assets/documents/conference-papers/WCEE2024-OReilly_Calvi.pdf)"
+  - "O'Reilly, G. J. (2023). European research synergies towards loss and risk-driven mitigation approaches. *20th International Symposium of the Macedonian Association of Structural Engineers (MASE)*, Skopje, N. Macedonia. [Presentation](http://gerardjoreilly.github.io/assets/documents/presentations/MASE20_Presentation_OReilly.pdf)"
